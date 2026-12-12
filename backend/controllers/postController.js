@@ -45,7 +45,7 @@ const getPosts = asyncHandler(async (req, res) => {
   }
 
   const countQuery = `SELECT COUNT(*)::int AS total FROM posts p ${whereClause}`;
-  const countRes = await db.query(countQuery, params);
+  const countRes = await db.query(countQuery, whereClause ? params : []);
   const total = countRes.rows[0].total;
 
   params.push(limit, offset);
