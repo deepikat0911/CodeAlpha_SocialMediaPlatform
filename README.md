@@ -4,17 +4,6 @@ ConnectSphere is a production-ready, full-stack social media web application bui
 
 ---
 
-## Table of Contents
-1. [Architecture & Folder Structure](#1-architecture--folder-structure)
-2. [Tech Stack](#2-tech-stack)
-3. [Database Setup (PostgreSQL / Neon / Supabase)](#3-database-setup-postgresql--neon--supabase)
-4. [Local Development Setup](#4-local-development-setup)
-5. [Vercel Deployment Guide](#5-vercel-deployment-guide)
-6. [Complete REST API Documentation](#6-complete-rest-api-documentation)
-7. [Demo Credentials](#7-demo-credentials)
-
----
-
 ## 1. Architecture & Folder Structure
 
 ```text
